@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+    </style>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home</title>
+        <link rel="stylesheet" href="Styling.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">
+            <img src="pic/Logo Judul.png">
+        </div>
+
+    
+        <nav class="wrapper">
+
+            <ul class="navigation">
+                <li><a href="Home.html" class="active">Home</a></li>
+                <li><a href="Cars.html">Cars</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="Showroom.html">Show Room</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+
+        </nav>
+
+    </div>
+
+
+    <div class="konten">
+        <div class="konten1">
+            <div class="contentimg">
+                <img src="pic/ElementHome.jpg">
+            </div>
+    
+            <div class="desc">
+                <h1 class="Tittle">
+                    “Driving Excellence, Defining Luxury."
+                </h1>
+                <br>
+                <h2 class="isi">Experience the pinnacle of automotive excellence with vehicles that blend top-tier performance and unparalleled luxury. Each car is a masterpiece, designed to elevate your journey and redefine what it means to drive in style.</h2>
+            </div>
+        </div>
+    
+        <div class="cars">
+            <h1 class="cars-content">
+                Featured Cars
+            </h1>
+            <br>
+    
+            <div class="slider">
+                <button onclick="slide(-1)"><</button>
+    
+                <div class="slide-content">
+                    <div class="slide-desc">
+                        <h1 id="cars-title"> AMG GT 63 S</h1>
+                        <br>
+                        <p id="cars-desc">The AMG GT 63 S Brabus is a modified version of the Mercedes-AMG GT 63, enhanced by Brabus with a more powerful 4.0-liter twin-turbo V8 engine, upgraded suspension, and improved exhaust system. It features an exclusive body kit and premium interior, delivering high performance with a more aggressive and luxurious appearance.</p>
+                    </div>
+                    <img src="pic/AMG GT 63 Brabus.jpg" id="cars-image">
+                </div>
+    
+                <button onclick="slide(1)">></button>
+            </div>
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3>Where Luxury Drives Excellence</h3>
+            </div>
+            <div class="Corporate">
+                <h3>Corporate</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Event</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Community</h3>
+                <ul>
+                    <li><a href="#">DiamondCut Motors Community</a></li>
+                    <li><a href="#">DiamondCutMotors Community Events</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fas fa-phone"></i></a>
+            </div>
+            <p>© 2024 DiamondCut Motors. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="js/slider.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+            
+    <div class="container" id="register-container">
+        <form>
+                <img src="pic/Logo Judul.png" style=" width: 500px; height: 150px;">
+                <h2>Sign-up your account</h2>
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name" placeholder="Your name...">
+            
+            <label for="email">Email</label>
+            <input type="text" name="email" id="email" placeholder="Your email...">
+            
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="Your password">
+            
+            <label for="confpassword">Confirm Password</label>
+            <input type="password" name="confpassword" id="confpassword" placeholder="Confirm Your password">
+            
+            <div class="box">
+                <input type="radio" name="gender" id="male">
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="female">
+                <label for="female">Female</label>
+            </div>
+
+            <div class="box">
+                <input type="checkbox" name="agreement" id="agreement">
+                <label for="agreement">I Agree to Register</label>
+            </div>
+
+            <div class="signin">
+                <button type="button" onclick="validateData()">
+                    Sign-In
+                </button>
+            </div>
+
+            
+        </form>
+    </div>
+
+    <div class="show_more">
+        <a href="Home.html"><button><</button></a>
+    </div>
+
+
+
+    <script src="js/login.js"></script>
+</body>
+</html>
